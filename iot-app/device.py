@@ -11,7 +11,7 @@ SERVER_URL = "http://localhost:5000/send"
 # 🔐 Shared AES key (32 bytes)
 SHARED_KEY = base64.b64decode("xgmTj/zKVhHSOodGXV64R2L1A9oTWyvLsN+c1Dapy7Y=")
 
-DATASET_PATH = os.path.join("data", "telemetry.csv")
+DATASET_PATH = os.path.join("data", "Dataset.csv")
 
 # 📄 CSV loader
 def load_csv(path):
